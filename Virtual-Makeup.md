@@ -2,7 +2,7 @@ The virtual makeup technology allows users to try on beauty products using augme
 
 Some virtual makeup features are separate effects, while others combine several tasks. The reason is high-performance requirements due to the usage of neural networks. In applications, you can combine these features based on device possibilities and product requirements.
 
-## The virtual makeup single effects 
+## Virtual makeup single effects 
 ### **Lips coloring** 
 Segments the lips area in real-time and allows modifying its color for virtual lipstick try-on.
 
